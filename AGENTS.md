@@ -19,3 +19,7 @@ Upgrade reminders emitted by this project's installed Next.js CLI during `next d
 ## Commit messages
 
 Never put author or attribution lines in a commit message. That means no `Co-Authored-By`, `Signed-off-by`, `Author` or "Generated with" lines, including ones a tool adds by default.
+
+## README
+
+Do not edit or touch `README.md` unless the user asks for it.
